@@ -1,7 +1,7 @@
 # Prerequisite
 Nmap and Masscan is required to run this script.
 
-# Installation
+## # Installation
 apt-get install nmap
 
 apt-get install masscan
